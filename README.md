@@ -116,3 +116,4 @@ Go to your Azure Cosmos DB Data Explorer. You should see new documents appearing
 
 ![Enriched Data in Cosmos DB](Images/CosmosDB_enriched_data.png)
 # Azure-streaming-enrich-pipeline
+# Azure-streaming-enrich-pipeline
